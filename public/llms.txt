@@ -25,6 +25,8 @@ Agent Tools helps developers estimate AI token cost and context usage, budget MC
 
 ## Guides
 
+- Raea: https://agent-tools-liard.vercel.app/raea/
+  - Render Anything Engine for coding agents, November 29, 2026. Free GPU-native video, motion graphics, 3D and game engine; React and TypeScript, no account. Pro $15 a month founding price (planned $25); Studio $99 (planned $149). FSL-1.1-ALv2 licence, not Apache/MIT. Speed claim is the vendor's own benchmark.
 - GrayPass: https://agent-tools-liard.vercel.app/graypass/
   - Post-login check before sensitive agent actions, November 29, 2026. Brainprint behavior evidence, four decisions (allow, verify again, hold, deny), signed Proof of Agency. No public pricing; starts with a Request Evaluation. MRR figures are the company's own claim, unverified.
 - Bifura: https://agent-tools-liard.vercel.app/bifura/
