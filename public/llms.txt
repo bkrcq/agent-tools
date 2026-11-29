@@ -1,6 +1,6 @@
 # Agent Tools — agent-tools-liard.vercel.app
 
-> Free, browser-based calculators and checkers for developers building AI coding agents. No signup. Updated November 28, 2026.
+> Free, browser-based calculators and checkers for developers building AI coding agents. No signup. Updated November 29, 2026.
 
 Agent Tools helps developers estimate AI token cost and context usage, budget MCP tool tokens, and validate AGENTS.md instruction files. All tools run in the browser. The site also publishes guides to new AI coding tools, agent frameworks, and model releases, with launch dates, pricing, limits, and what is still unconfirmed.
 
@@ -25,6 +25,8 @@ Agent Tools helps developers estimate AI token cost and context usage, budget MC
 
 ## Guides
 
+- GrayPass: https://agent-tools-liard.vercel.app/graypass/
+  - Post-login check before sensitive agent actions, November 29, 2026. Brainprint behavior evidence, four decisions (allow, verify again, hold, deny), signed Proof of Agency. No public pricing; starts with a Request Evaluation. MRR figures are the company's own claim, unverified.
 - Bifura: https://agent-tools-liard.vercel.app/bifura/
   - Agent-readiness check for websites, November 27, 2026. Free score, $14 report, $19 per month. Score is Bifura's own Score v3 and is not a Google ranking factor.
 - AI Token Usage Guide: https://agent-tools-liard.vercel.app/ai-token-usage-guide/
