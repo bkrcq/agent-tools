@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 
 export const metadata: Metadata = {
-  title: 'Raea: Free AI Video and Game Engine for Coding Agents',
+  title: 'Raea: Free AI Video and Game Engine',
   description:
     'Raea turns a prompt into a video, 3D scene or game written as React and TypeScript, rendered on your own GPU. Free with no account; Pro is $15 a month.',
   alternates: { canonical: '/raea/' },
@@ -56,7 +56,7 @@ const faqJson = {
 const articleJson = {
   '@context': 'https://schema.org',
   '@type': 'Article',
-  headline: 'Raea: Free AI Video and Game Engine for Coding Agents',
+  headline: 'Raea: Free AI Video and Game Engine',
   description:
     'What raea (Render Anything Engine) is, how to install it, how to render your first video, what it can make, how it works with a coding agent, what it costs, and the licence — plus where the speed claim comes from.',
   author: { '@type': 'Organization', name: 'Agent Tools' },
