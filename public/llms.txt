@@ -1,6 +1,6 @@
 # Agent Tools — agent-tools-liard.vercel.app
 
-> Free, browser-based calculators and checkers for developers building AI coding agents. No signup. Updated December 1, 2026.
+> Free, browser-based calculators and checkers for developers building AI coding agents. No signup. Updated December 2, 2026.
 
 Agent Tools helps developers estimate AI token cost and context usage, budget MCP tool tokens, and validate AGENTS.md instruction files. All tools run in the browser. The site also publishes guides to new AI coding tools, agent frameworks, and model releases, with launch dates, pricing, limits, and what is still unconfirmed.
 
@@ -25,6 +25,8 @@ Agent Tools helps developers estimate AI token cost and context usage, budget MC
 
 ## Guides
 
+- returnmd: https://agent-tools-liard.vercel.app/returnmd/
+  - Serve markdown to AI agents and see who reads your site, December 2, 2026. Free MIT npm middleware, 329+ AI agent index, Accept: text/markdown content negotiation, .md suffixes, per-agent rules (403 block, 307 redirect, keep HTML), auto-generates llms.txt, sitemap.xml, robots.txt. Limits: 250 changed pages per sync run, public pages only, first agent hit gets HTML; returnmd.com still under construction. Vendor numbers are claims, not independently measured.
 - AEOsome: https://agent-tools-liard.vercel.app/aeosome/
   - Get your products recommended by AI assistants, December 1, 2026. Monitor whether ChatGPT and Google AI Mode recommend each product, audit the page they read, optimize with prioritized fixes, verify by asking again. Shopify and WooCommerce, one-click setup. AppSumo lifetime deal $89.10 as listed December 1, 2026; code PH10 extra 10% off until December 7, first 200 buyers. No recommendation guarantee; fixes show up after engines re-crawl, typically a few weeks.
 - Skillland: https://agent-tools-liard.vercel.app/skillland/
