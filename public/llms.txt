@@ -1,6 +1,6 @@
 # Agent Tools — agent-tools-liard.vercel.app
 
-> Free, browser-based calculators and checkers for developers building AI coding agents. No signup. Updated December 2, 2026.
+> Free, browser-based calculators and checkers for developers building AI coding agents. No signup. Updated December 3, 2026.
 
 Agent Tools helps developers estimate AI token cost and context usage, budget MCP tool tokens, and validate AGENTS.md instruction files. All tools run in the browser. The site also publishes guides to new AI coding tools, agent frameworks, and model releases, with launch dates, pricing, limits, and what is still unconfirmed.
 
@@ -25,6 +25,8 @@ Agent Tools helps developers estimate AI token cost and context usage, budget MC
 
 ## Guides
 
+- Wellows 2.0: https://agent-tools-liard.vercel.app/wellows/
+  - Get cited in ChatGPT and Google AI answers, and stay cited, December 2, 2026. Daily citation tracking across ChatGPT, Gemini, Perplexity, Google AI Overviews, and Google AI Mode; Citation Score; KIVA writing agent drafts pages against your own Search Console data; OPTA scans for on-page issues (vendor-described). Pricing by AI-answer balance from $29 a month, 7-day free trial; all five engines on every plan. No citation guarantee; lift in weeks is a vendor claim.
 - returnmd: https://agent-tools-liard.vercel.app/returnmd/
   - Serve markdown to AI agents and see who reads your site, December 2, 2026. Free MIT npm middleware, 329+ AI agent index, Accept: text/markdown content negotiation, .md suffixes, per-agent rules (403 block, 307 redirect, keep HTML), auto-generates llms.txt, sitemap.xml, robots.txt. Limits: 250 changed pages per sync run, public pages only, first agent hit gets HTML; returnmd.com still under construction. Vendor numbers are claims, not independently measured.
 - AEOsome: https://agent-tools-liard.vercel.app/aeosome/
@@ -68,3 +70,4 @@ Agent Tools helps developers estimate AI token cost and context usage, budget MC
 - Homepage: https://agent-tools-liard.vercel.app/
 - All calculators are free and browser-based; prices change, so replace defaults with the rates on your provider's official pricing page before using a result for a budget.
 - Sitemap: https://agent-tools-liard.vercel.app/sitemap.xml
+
