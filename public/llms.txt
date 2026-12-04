@@ -1,6 +1,6 @@
 # Agent Tools — agent-tools-liard.vercel.app
 
-> Free, browser-based calculators and checkers for developers building AI coding agents. No signup. Updated December 3, 2026.
+> Free, browser-based calculators and checkers for developers building AI coding agents. No signup. Updated December 4, 2026.
 
 Agent Tools helps developers estimate AI token cost and context usage, budget MCP tool tokens, and validate AGENTS.md instruction files. All tools run in the browser. The site also publishes guides to new AI coding tools, agent frameworks, and model releases, with launch dates, pricing, limits, and what is still unconfirmed.
 
@@ -25,6 +25,8 @@ Agent Tools helps developers estimate AI token cost and context usage, budget MC
 
 ## Guides
 
+- Wiro AI: https://agent-tools-liard.vercel.app/wiro-ai/
+  - Give every AI agent its own computer in the cloud, December 3, 2026. A private pod per agent that installs software, browses the web, and works 24/7 on a schedule; 13 ready-made agents (review replies, ads, newsletters, video, voice receptionist); Starter $5 a month with $5 of AI usage included, Pro $30, Max $100; 1,000+ models through one API and an MCP server. The 10-minute video and launch code are vendor claims, not independently verified.
 - Wellows 2.0: https://agent-tools-liard.vercel.app/wellows/
   - Get cited in ChatGPT and Google AI answers, and stay cited, December 2, 2026. Daily citation tracking across ChatGPT, Gemini, Perplexity, Google AI Overviews, and Google AI Mode; Citation Score; KIVA writing agent drafts pages against your own Search Console data; OPTA scans for on-page issues (vendor-described). Pricing by AI-answer balance from $29 a month, 7-day free trial; all five engines on every plan. No citation guarantee; lift in weeks is a vendor claim.
 - returnmd: https://agent-tools-liard.vercel.app/returnmd/
