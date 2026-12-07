@@ -1,6 +1,6 @@
 # Agent Tools — agent-tools-liard.vercel.app
 
-> Free, browser-based calculators and checkers for developers building AI coding agents. No signup. Updated December 5, 2026.
+> Free, browser-based calculators and checkers for developers building AI coding agents. No signup. Updated December 7, 2026.
 
 Agent Tools helps developers estimate AI token cost and context usage, budget MCP tool tokens, and validate AGENTS.md instruction files. All tools run in the browser. The site also publishes guides to new AI coding tools, agent frameworks, and model releases, with launch dates, pricing, limits, and what is still unconfirmed.
 
@@ -25,6 +25,8 @@ Agent Tools helps developers estimate AI token cost and context usage, budget MC
 
 ## Guides
 
+- Strata: https://agent-tools-liard.vercel.app/strata/
+  - Run a 125B model on a gaming PC you already own, December 7, 2026. Free, open-source local inference engine (Niko1221/Strata, MIT): Qwen3.8-Flash-Next 125B, Qwen4-35B-A3B, Tencent Hy4-Flash and more; NVIDIA, AMD, Intel Arc and Apple Silicon; one-click install, desktop app or `strata launch`, `strata connect` hooks up Claude Code, Codex and OpenCode. The 50-100+ tokens per second figure is third-party coverage, not a project benchmark.
 - Propello: https://agent-tools-liard.vercel.app/propello/
   - Turn your Claude, Codex, Gemini or Cursor subscription into an app builder, December 5, 2026. MCP connection to a cloud workspace with sign-in, database and preview links; Launch $8 a month per live app (40 build hours, 500,000 monthly visits); free to build up to 3 projects. The "$100–200 a month on credit builders" comparison is the maker's claim, not a measured average.
 - Wiro AI: https://agent-tools-liard.vercel.app/wiro-ai/
