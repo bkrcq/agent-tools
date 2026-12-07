@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 
 export const metadata: Metadata = {
-  title: 'Propello: Build Apps on Your Claude/Codex Subscription',
+  title: 'Propello: Build Apps on Your AI Subscription',
   description:
     'Propello connects your Claude, Codex, Gemini or Cursor subscription to a cloud workspace via MCP, so you build and host apps for a flat $8 per live app a month.',
   alternates: { canonical: '/propello/' },
