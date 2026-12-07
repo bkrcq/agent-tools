@@ -12,6 +12,10 @@ Agent Tools helps developers estimate AI token cost and context usage, budget MC
 
 ## Free tools
 
+- MCP Server Context Window Cost Calculator: https://agent-tools-liard.vercel.app/mcp-server-context-window-cost/
+  - Toggle 15 measured MCP server schema footprints (Fetch, Playwright, MongoDB, Firecrawl, Notion, GitHub) or paste tools/list JSON locally to calculate upfront context window percentage, multi-turn prompt-cached dollar cost, and lazy-loaded CLI/skills savings.
+- AI Agent Cost Calculator: https://agent-tools-liard.vercel.app/ai-agent-cost-calculator/
+  - Estimate multi-turn AI agent cost per run and per month with quadratic history compounding, MCP schema overhead, separate input/output pricing, and prefix prompt caching.
 - AI Token Cost Calculator: https://agent-tools-liard.vercel.app/ai-token-cost-calculator/
   - Estimate LLM input and output cost per call, per day, and per month from your own token counts and provider prices. Free, no signup.
 - Context Window Calculator: https://agent-tools-liard.vercel.app/context-window-calculator/
