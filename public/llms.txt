@@ -1,6 +1,6 @@
 # Agent Tools — agent-tools-liard.vercel.app
 
-> Free, browser-based calculators and checkers for developers building AI coding agents. No signup. Updated December 7, 2026.
+> Free, browser-based calculators and checkers for developers building AI coding agents. No signup. Updated December 8, 2026.
 
 Agent Tools helps developers estimate AI token cost and context usage, budget MCP tool tokens, and validate AGENTS.md instruction files. All tools run in the browser. The site also publishes guides to new AI coding tools, agent frameworks, and model releases, with launch dates, pricing, limits, and what is still unconfirmed.
 
@@ -29,6 +29,8 @@ Agent Tools helps developers estimate AI token cost and context usage, budget MC
 
 ## Guides
 
+- Magnitude: https://agent-tools-liard.vercel.app/magnitude/
+  - Run big models on the Mac or PC you already own, December 8, 2026. Free, open-source inference engine (magnitudedev/magnitude, Apache 2.0): spreads models across GPU VRAM, system RAM and NVMe SSD with expert prefetching; any GGUF model from Hugging Face in a supported family; Apple Silicon, NVIDIA, AMD, Intel or CPU-only; one-click connect for Pi, OpenCode, Codex, Claude Code and Cline. Speed figures are the project's own benchmarks, not independently reproduced.
 - Strata: https://agent-tools-liard.vercel.app/strata/
   - Run a 125B model on a gaming PC you already own, December 7, 2026. Free, open-source local inference engine (Niko1221/Strata, MIT): Qwen3.8-Flash-Next 125B, Qwen4-35B-A3B, Tencent Hy4-Flash and more; NVIDIA, AMD, Intel Arc and Apple Silicon; one-click install, desktop app or `strata launch`, `strata connect` hooks up Claude Code, Codex and OpenCode. The 50-100+ tokens per second figure is third-party coverage, not a project benchmark.
 - Propello: https://agent-tools-liard.vercel.app/propello/
