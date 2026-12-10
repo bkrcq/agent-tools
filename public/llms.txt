@@ -1,6 +1,6 @@
 # Agent Tools — agent-tools-liard.vercel.app
 
-> Free, browser-based calculators and checkers for developers building AI coding agents. No signup. Updated December 8, 2026.
+> Free, browser-based calculators and checkers for developers building AI coding agents. No signup. Updated December 10, 2026.
 
 Agent Tools helps developers estimate AI token cost and context usage, budget MCP tool tokens, and validate AGENTS.md instruction files. All tools run in the browser. The site also publishes guides to new AI coding tools, agent frameworks, and model releases, with launch dates, pricing, limits, and what is still unconfirmed.
 
@@ -29,6 +29,8 @@ Agent Tools helps developers estimate AI token cost and context usage, budget MC
 
 ## Guides
 
+- Lenz: https://agent-tools-liard.vercel.app/lenz/
+  - A second pair of eyes for your ChatGPT and Claude work, December 9, 2026. Checks the figures, dates and citations in your draft against primary and authoritative sources, with evidence on every flag; fast check is a three-model verdict in about 5-10 seconds, deep check runs eight models across five stages in about 90 seconds. Free for 60 checks a month, Plus $19 a month; Product Hunt accounts get the first month of Plus free until December 31, 2026. The 63% model-disagreement figure is Lenz's own study, not independently replicated.
 - Magnitude: https://agent-tools-liard.vercel.app/magnitude/
   - Run big models on the Mac or PC you already own, December 8, 2026. Free, open-source inference engine (magnitudedev/magnitude, Apache 2.0): spreads models across GPU VRAM, system RAM and NVMe SSD with expert prefetching; any GGUF model from Hugging Face in a supported family; Apple Silicon, NVIDIA, AMD, Intel or CPU-only; one-click connect for Pi, OpenCode, Codex, Claude Code and Cline. Speed figures are the project's own benchmarks, not independently reproduced.
 - Strata: https://agent-tools-liard.vercel.app/strata/
