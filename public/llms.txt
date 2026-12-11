@@ -1,6 +1,6 @@
 # Agent Tools — agent-tools-liard.vercel.app
 
-> Free, browser-based calculators and checkers for developers building AI coding agents. No signup. Updated December 10, 2026.
+> Free, browser-based calculators and checkers for developers building AI coding agents. No signup. Updated December 11, 2026.
 
 Agent Tools helps developers estimate AI token cost and context usage, budget MCP tool tokens, and validate AGENTS.md instruction files. All tools run in the browser. The site also publishes guides to new AI coding tools, agent frameworks, and model releases, with launch dates, pricing, limits, and what is still unconfirmed.
 
@@ -29,6 +29,8 @@ Agent Tools helps developers estimate AI token cost and context usage, budget MC
 
 ## Guides
 
+- Kilo Desktop: https://agent-tools-liard.vercel.app/kilo-desktop/
+  - Run several coding agents side by side in one window, December 10, 2026. Parallel sessions in isolated git worktrees, a kanban Workspace Board, Plan/Code/Ask/Debug agents, live Jupyter notebooks with conda environments, and 500+ models at provider rates with local models free; free for individuals, Teams $15 per user per month, 5% processing fee on card purchases of credits. GA November 17, 2026, v1.0.1 December 7, 2026. No Product Hunt rank is asserted — trackers conflicted while voting was still open.
 - Lenz: https://agent-tools-liard.vercel.app/lenz/
   - A second pair of eyes for your ChatGPT and Claude work, December 9, 2026. Checks the figures, dates and citations in your draft against primary and authoritative sources, with evidence on every flag; fast check is a three-model verdict in about 5-10 seconds, deep check runs eight models across five stages in about 90 seconds. Free for 60 checks a month, Plus $19 a month; Product Hunt accounts get the first month of Plus free until December 31, 2026. The 63% model-disagreement figure is Lenz's own study, not independently replicated.
 - Magnitude: https://agent-tools-liard.vercel.app/magnitude/
