@@ -1,6 +1,6 @@
 # Agent Tools — agent-tools-liard.vercel.app
 
-> Free, browser-based calculators and checkers for developers building AI coding agents. No signup. Updated December 11, 2026.
+> Free, browser-based calculators and checkers for developers building AI coding agents. No signup. Updated December 12, 2026.
 
 Agent Tools helps developers estimate AI token cost and context usage, budget MCP tool tokens, and validate AGENTS.md instruction files. All tools run in the browser. The site also publishes guides to new AI coding tools, agent frameworks, and model releases, with launch dates, pricing, limits, and what is still unconfirmed.
 
@@ -29,6 +29,8 @@ Agent Tools helps developers estimate AI token cost and context usage, budget MC
 
 ## Guides
 
+- GPT-6.3 Astra: https://agent-tools-liard.vercel.app/gpt-6-3-astra/
+  - OpenAI flagship released December 11, 2026, with a pricing calculator. API $8 input / $0.40 cached / $40 output per 1M tokens (unchanged from GPT-6.2 Astra), $16/$0.80/$60 for the whole request over 272,000 input tokens, Batch half price, Fast double; 1.05M context, 128K max output; native audio/video input and persistent mode (hours to more than a day) in Codex and the Responses API; 3x included usage on Plus/Pro/Business; Pro mode and Ultrafast not supported. Benchmark figures are vendor-reported / launch-day tracker numbers.
 - Kilo Desktop: https://agent-tools-liard.vercel.app/kilo-desktop/
   - Run several coding agents side by side in one window, December 10, 2026. Parallel sessions in isolated git worktrees, a kanban Workspace Board, Plan/Code/Ask/Debug agents, live Jupyter notebooks with conda environments, and 500+ models at provider rates with local models free; free for individuals, Teams $15 per user per month, 5% processing fee on card purchases of credits. GA November 17, 2026, v1.0.1 December 7, 2026. No Product Hunt rank is asserted — trackers conflicted while voting was still open.
 - Lenz: https://agent-tools-liard.vercel.app/lenz/
