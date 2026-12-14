@@ -48,7 +48,7 @@ export function McpBudgetCalculator() {
   </CalculatorCard>;
 }
 
-function CalculatorCard({ title, description, children }: { title: string; description: string; children: React.ReactNode }) { return <section className="card calculator"><h2>{title}</h2><p className="muted">{description}</p>{children}</section>; }
+function CalculatorCard({ title, description, children }: { title: string; description: string; children: React.ReactNode }) { return <section className="card calculator"><p className="calculator-title">{title}</p><p className="muted">{description}</p>{children}</section>; }
 function NumberInput({ label, value, onChange, step = '1' }: { label: string; value: number; onChange: (value: number) => void; step?: string }) { return <label className="field"><span>{label}</span><input type="number" min="0" step={step} value={value} onChange={(event) => onChange(Number(event.target.value) || 0)} /></label>; }
 function ResultGrid({ values }: { values: string[][] }) { return <div className="results">{values.map(([label, value]) => <div className="result" key={label}><span>{label}</span><strong>{value}</strong></div>)}</div>; }
 function money(value: number) { return new Intl.NumberFormat('en-US', { style: 'currency', currency: 'USD', maximumFractionDigits: 6 }).format(value); }
