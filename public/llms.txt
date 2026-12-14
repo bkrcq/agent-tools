@@ -55,6 +55,7 @@ Agent Tools helps developers estimate AI token cost and context usage, budget MC
   - Get your products recommended by AI assistants, December 1, 2026. Monitor whether ChatGPT and Google AI Mode recommend each product, audit the page they read, optimize with prioritized fixes, verify by asking again. Shopify and WooCommerce, one-click setup. AppSumo lifetime deal $89.10 as listed December 1, 2026; code PH10 extra 10% off until December 7, first 200 buyers. No recommendation guarantee; fixes show up after engines re-crawl, typically a few weeks.
 - Skillland: https://agent-tools-liard.vercel.app/skillland/
   - Score agent skills before you install them, November 30, 2026. Grades 4,462 popular skills on four areas (specification, description, structure, security) with 58 rules; free browser validator, npm CLI and GitHub Action. The score measures how well a SKILL.md is written, not whether the skill is good at its job.
+- SkillSpector Checklist: https://agent-tools-liard.vercel.app/scan-agent-skill-before-installing/
 - Raea: https://agent-tools-liard.vercel.app/raea/
   - Render Anything Engine for coding agents, November 29, 2026. Free GPU-native video, motion graphics, 3D and game engine; React and TypeScript, no account. Pro $15 a month founding price (planned $25); Studio $99 (planned $149). FSL-1.1-ALv2 licence, not Apache/MIT. Speed claim is the vendor's own benchmark.
 - GrayPass: https://agent-tools-liard.vercel.app/graypass/

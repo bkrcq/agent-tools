@@ -4,7 +4,7 @@ import Link from 'next/link';
 export const metadata: Metadata = {
   title: 'Claude Code to Pi: Should You Switch? A 2026 Guide',
   description:
-    'A developer quit Claude Code for Pi after a year, and the post hit the Hacker News front page. What Pi actually is, what it deliberately leaves out (no permission system, no sub-agents), and whether switching saves you money.',
+    'A developer quit Claude Code for Pi after a year. What Pi is, what it leaves out (no permission system, no sub-agents), and whether switching saves money.',
   alternates: { canonical: '/claude-code-to-pi/' },
 };
 

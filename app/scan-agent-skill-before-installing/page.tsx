@@ -14,7 +14,7 @@ const PAGE_PATH = "/scan-agent-skill-before-installing";
 export const metadata: Metadata = {
   title: "SkillSpector Checklist: Scan Agent Skills Before Installing",
   description:
-    "Scan an agent skill with NVIDIA SkillSpector before installing: a 5-minute static checklist for directories, SKILL.md files, zips and Git links, how to read the 0-100 risk score, and how to handle false positives without auto-blocking.",
+    "Scan an agent skill with NVIDIA SkillSpector before installing: a 5-minute checklist, how to read the 0-100 risk score, and how to handle false positives.",
   keywords: [
     "SkillSpector",
     "scan agent skills before installing",

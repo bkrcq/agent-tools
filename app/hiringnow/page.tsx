@@ -4,7 +4,7 @@ import Link from 'next/link';
 export const metadata: Metadata = {
   title: 'HiringNow: AI Job Agent Guide & Pricing',
   description:
-    'HiringNow (launched 16 Oct 2026, Product Hunt #1 on 14 Nov) is an AI job agent that scans 247,000+ company career sites, tailors your resume, and applies only with your approval. Pricing, the one independent review, and the AIApply comparison.',
+    'HiringNow scans 247,000+ career sites, tailors your resume, and applies only with your approval. Pricing, the independent review, and AIApply comparison.',
   alternates: { canonical: '/hiringnow/' },
 };
 

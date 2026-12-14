@@ -4,7 +4,7 @@ import Link from 'next/link';
 export const metadata: Metadata = {
   title: 'Jev + Opus Routing: 98.8% at 4x Lower Cost',
   description:
-    'Hightouch tested decision models as judges for identity resolution: Jev alone scored 95.6% at $0.05 per 1,000 identities, Claude Opus 5.5 scored 99.0% at $3.86. Routing only Jev\u2019s low-confidence cases (30\u201390%) to Opus reached 98.8% at $0.88 \u2014 near-frontier accuracy for a quarter of the cost.',
+    'Jev + Claude Opus 5.5 hybrid routing hit 98.8% accuracy at $0.88 per 1,000 identities in Hightouch\u2019s test \u2014 near-frontier quality for a quarter of the cost.',
   alternates: { canonical: '/jev-hybrid-routing/' },
 };
 
