@@ -1,6 +1,6 @@
 # Agent Tools — agent-tools-liard.vercel.app
 
-> Free, browser-based calculators and checkers for developers building AI coding agents. No signup. Updated December 13, 2026.
+> Free, browser-based calculators and checkers for developers building AI coding agents. No signup. Updated December 14, 2026.
 
 Agent Tools helps developers estimate AI token cost and context usage, budget MCP tool tokens, and validate AGENTS.md instruction files. All tools run in the browser. The site also publishes guides to new AI coding tools, agent frameworks, and model releases, with launch dates, pricing, limits, and what is still unconfirmed.
 
@@ -29,6 +29,8 @@ Agent Tools helps developers estimate AI token cost and context usage, budget MC
 
 ## Guides
 
+- Sitepeel: https://agent-tools-liard.vercel.app/sitepeel/
+  - Turn any website into a DESIGN.md your coding agent can follow, surfaced on Product Hunt December 13, 2026. Chrome/Edge/Brave extension with 15 tools in one dock (inspect, clone page/prompt, Design MD, extract assets, colors, fonts, measure, edit text, screenshot, responsive viewer, swap fonts, move & delete, AI slop checker, tech stack): six free for good with a free account, the other nine with 5 free uses each; website tools free to start; free MCP server for Claude Code, Cursor, Codex and VS Code. Lifetime access is one payment, no subscription — third-party launch coverage reported $29 one-time on December 13, 2026, while Sitepeel's static pages do not publish the figure, so check the checkout price. Not related to sitepeel.io. Page includes a free-allowance calculator and the copyright line for extracted designs.
 - Tabifai: https://agent-tools-liard.vercel.app/tabifai/
   - Self-healing AI web scrapers, Product Hunt #3 on December 12, 2026. Describe a dataset in plain English; AI agents build Python/Playwright scrapers in a sandbox, run them on a schedule, and repair and rerun them when a site changes (vendor claim, not independently tested here). Pricing checked December 13, 2026: free trial $0 (1,000 credits, 2 datasets, 30 rows), Pro $49/month (30,000 credits, 20 datasets, 50,000 rows, hourly runs), Business $399/month (300,000 credits, unlimited datasets, 500,000 rows, cron schedules); yearly plans get two months free, top-up packs never expire. Credits cover AI, sandboxes, browsers and 100+ built-in data sources; exports to Sheets, Postgres, webhooks and MCP. Page includes a credits calculator and a vs Apify / Firecrawl comparison.
 - GPT-6.3 Astra: https://agent-tools-liard.vercel.app/gpt-6-3-astra/
