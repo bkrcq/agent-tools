@@ -4,7 +4,7 @@ import Link from 'next/link';
 export const metadata: Metadata = {
   title: 'AEOsome: Get Your Products Recommended by AI',
   description:
-    'AEOsome monitors whether ChatGPT and Google AI Mode recommend your products, audits the pages they read, and gives prioritized fixes. Shopify and WooCommerce, one-click setup.',
+    'AEOsome checks whether ChatGPT and Google AI Mode recommend your products, audits pages they read, gives prioritized fixes. Shopify, WooCommerce, one-click.',
   alternates: { canonical: '/aeosome/' },
 };
 

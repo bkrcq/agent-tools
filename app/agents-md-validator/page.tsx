@@ -1,7 +1,7 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import Validator from '@/components/validator';
-export const metadata: Metadata = { title: 'AGENTS.md Validator & Checker — Validate AGENTS.md, CLAUDE.md & Codex Files', description: 'Validate your AGENTS.md file: paste an AI coding instruction file and check whether it covers purpose, setup, tests, structure, style, commits, environment variables, and safety rules.', alternates: { canonical: '/agents-md-validator/' } };
+export const metadata: Metadata = { title: 'AGENTS.md Validator & Checker — Validate AGENTS.md, CLAUDE.md & Codex Files', description: 'Validate your AGENTS.md: paste an AI coding instruction file and check it covers purpose, setup, tests, structure, style, commits, env vars, and safety.', alternates: { canonical: '/agents-md-validator/' } };
 
 const faqs = [
   {

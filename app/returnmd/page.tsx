@@ -4,7 +4,7 @@ import Link from 'next/link';
 export const metadata: Metadata = {
   title: 'returnmd: Serve Markdown to AI Agents',
   description:
-    'returnmd is a free MIT middleware that shows which AI agents visit your site and serves them markdown instead of HTML. Install, the 329-agent index, and where it stops.',
+    'returnmd is free MIT middleware showing which AI agents visit your site, serving them markdown instead of HTML. Install, the 329-agent index, and its limits.',
   alternates: { canonical: '/returnmd/' },
 };
 

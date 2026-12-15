@@ -4,7 +4,7 @@ import Link from 'next/link';
 export const metadata: Metadata = {
   title: 'Libghostty 1.0: Should You Embed It?',
   description:
-    'libghostty-vt hit 1.0 on 6 November 2026 with a stable C ABI. What the release actually freezes, who already runs on it (JetBrains confirmed, Neovim pending), and when to embed it instead of libvterm or xterm.js.',
+    'libghostty-vt hit 1.0 on 6 November 2026 with a stable C ABI. What it freezes, who runs on it (JetBrains confirmed, Neovim pending), and when to embed it.',
   alternates: { canonical: '/libghostty-1-0/' },
 };
 

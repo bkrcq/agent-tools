@@ -4,7 +4,7 @@ import Link from 'next/link';
 export const metadata: Metadata = {
   title: 'Postman Config Check for Codex and Claude Code',
   description:
-    'Opening Postman desktop 12.33.4 reportedly auto-installed plugins into Codex and Claude Code. Check ~/.codex/config.toml and ~/.claude/settings.json, and remove the plugin and its startup hook if you did not ask for it.',
+    'Postman desktop 12.33.4 reportedly auto-installed plugins into Codex and Claude Code. Check ~/.codex/config.toml and ~/.claude/settings.json for its hook.',
   alternates: { canonical: '/postman-codex-claude-check/' },
 };
 

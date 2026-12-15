@@ -4,7 +4,7 @@ import Link from 'next/link';
 export const metadata: Metadata = {
   title: 'Muse Ember vs Haiku 5.5: Cost per Task',
   description:
-    'Muse Ember ties Haiku 5.5 on the Artificial Analysis Index at a third of the cost per task \u2014 with identical token prices. Where the saving comes from, and the gaps.',
+    'Muse Ember ties Haiku 5.5 on the Artificial Analysis Index at a third of the cost per task, with identical token prices. Where the saving comes from.',
   alternates: { canonical: '/muse-ember-vs-haiku/' },
 };
 

@@ -4,7 +4,7 @@ import Link from 'next/link';
 export const metadata: Metadata = {
   title: 'Rankhog: Let Claude Code Do Reddit Marketing',
   description:
-    'Rankhog finds people on Reddit asking for what you sell, drafts replies that help first, and posts them at a human pace — or lets Claude Code run it via MCP. Pricing, setup, and the ban risk.',
+    'Rankhog finds people on Reddit asking for what you sell, drafts helpful replies, and posts at a human pace — or Claude Code runs it via MCP. Pricing, ban risk.',
   alternates: { canonical: '/rankhog/' },
 };
 

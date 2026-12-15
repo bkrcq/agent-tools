@@ -4,7 +4,7 @@ import Link from 'next/link';
 export const metadata: Metadata = {
   title: "Claude Code Secret Leak: 'Don't Ask Again'",
   description:
-    'Apiiro found 1,122 public copies of Claude Code’s .claude/settings.local.json holding real secrets. Search your GitHub org, check git history, and rotate anything that was committed — deleting the file is not enough.',
+    'Apiiro found 1,122 public copies of Claude Code’s .claude/settings.local.json with real secrets. Search your GitHub org and rotate anything committed.',
   alternates: { canonical: '/claude-code-secret-leak-check/' },
 };
 
