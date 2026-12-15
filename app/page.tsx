@@ -47,6 +47,7 @@ const guideGroups: { heading: string; guides: { href: string; title: string; tex
       { href: '/gemini-4-hydrogen', title: 'Gemini 4 Hydrogen guide', text: 'Google’s fast Gemini 4 model, plus the Antigravity Orchestrator that pairs it with Carbon.' },
       { href: '/perplexity-decider-v1-3', title: 'Perplexity Decider v1.3 guide', text: 'A decision model that also extracts text spans, with Locate extraction.' },
       { href: '/gpt-6-3-astra', title: 'GPT-6.3 Astra pricing calculator', text: 'Pricing a flagship model? $8/$40 per million tokens, $16/$60 over 272K input, plus persistent mode budgeting.' },
+      { href: '/deepseek-v4-1-flash-1214', title: 'DeepSeek V4.1 Flash 1214 pricing calculator', text: 'Open-weight computer-use model at $0.15/$0.60 per million off-peak — peak hours and cache hits decide the bill.' },
     ],
   },
   {
@@ -124,7 +125,7 @@ export default function Home() {
       <section className="stats-strip" aria-label="Site at a glance">
         <div className="shell stats-inner">
           <div><strong>7</strong><span>free tools</span></div>
-          <div><strong>40</strong><span>guides &amp; checks</span></div>
+          <div><strong>41</strong><span>guides &amp; checks</span></div>
           <div><strong>$0</strong><span>no signup</span></div>
           <div><strong>100%</strong><span>in-browser</span></div>
         </div>
@@ -168,7 +169,7 @@ export default function Home() {
         <div className="section-heading guides-heading">
           <div>
             <p className="eyebrow">Guides &amp; checks</p>
-            <h2>40 guides and self-checks</h2>
+            <h2>41 guides and self-checks</h2>
           </div>
           <p className="muted">Short reads and checks for the problems developers hit when running coding agents.</p>
         </div>
