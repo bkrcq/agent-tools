@@ -49,6 +49,8 @@ const guideGroups: { heading: string; guides: { href: string; title: string; tex
       { href: '/gpt-6-3-astra', title: 'GPT-6.3 Astra pricing calculator', text: 'Pricing a flagship model? $8/$40 per million tokens, $16/$60 over 272K input, plus persistent mode budgeting.' },
       { href: '/deepseek-v4-1-flash-1214', title: 'DeepSeek V4.1 Flash 1214 pricing calculator', text: 'Open-weight computer-use model at $0.15/$0.60 per million off-peak — peak hours and cache hits decide the bill.' },
       { href: '/gemini-decision-2', title: 'Gemini Decision 2 pricing calculator', text: 'Judge model at $0.10 per million input, $0 output — 1,000 questions on one shared input, thresholds need recalibrating.' },
+      { href: '/muse-video-2', title: 'Muse Video 2 cost calculator', text: 'Meta video at $0.08/sec out and $0.08/sec in — edits bill double; Image 2 frames are $0.01 each.' },
+      { href: '/mistral-5-flash-nano', title: 'Mistral 5 Flash & Nano pricing calculator', text: 'Open-weight previews at $0.21/$0.60 and $0.105/$0.30 per million — Nano is exactly half of Flash.' },
     ],
   },
   {
@@ -126,7 +128,7 @@ export default function Home() {
       <section className="stats-strip" aria-label="Site at a glance">
         <div className="shell stats-inner">
           <div><strong>7</strong><span>free tools</span></div>
-          <div><strong>42</strong><span>guides &amp; checks</span></div>
+          <div><strong>44</strong><span>guides &amp; checks</span></div>
           <div><strong>$0</strong><span>no signup</span></div>
           <div><strong>100%</strong><span>in-browser</span></div>
         </div>
@@ -170,7 +172,7 @@ export default function Home() {
         <div className="section-heading guides-heading">
           <div>
             <p className="eyebrow">Guides &amp; checks</p>
-            <h2>42 guides and self-checks</h2>
+            <h2>44 guides and self-checks</h2>
           </div>
           <p className="muted">Short reads and checks for the problems developers hit when running coding agents.</p>
         </div>

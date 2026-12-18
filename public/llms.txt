@@ -1,6 +1,6 @@
 # Agent Tools — agent-tools-liard.vercel.app
 
-> Free, browser-based calculators and checkers for developers building AI coding agents. No signup. Updated December 16, 2026.
+> Free, browser-based calculators and checkers for developers building AI coding agents. No signup. Updated December 18, 2026.
 
 Agent Tools helps developers estimate AI token cost and context usage, budget MCP tool tokens, and validate AGENTS.md instruction files. All tools run in the browser. The site also publishes guides to new AI coding tools, agent frameworks, and model releases, with launch dates, pricing, limits, and what is still unconfirmed.
 
@@ -29,6 +29,10 @@ Agent Tools helps developers estimate AI token cost and context usage, budget MC
 
 ## Guides
 
+- Mistral 5 Flash & Nano Pricing Calculator: https://agent-tools-liard.vercel.app/mistral-5-flash-nano/
+  - Mistral's open-weight preview models announced December 17, 2026 with NVIDIA / Nemotron Coalition (the "NemoChonks"): Flash 422B total / 24B active, Nano 95B / 6.7B active (docs; blog rounds to 7B), both 1M context, 256K max output, Public Preview v5.0. Preview API prices per million tokens: Flash $0.21 input / $0.025 cached / $0.60 output, Nano exactly half at $0.105 / $0.0125 / $0.30 (mistral.ai/news/mistral-5, checked December 18, 2026). Nano runs on a single NVIDIA Hopper GPU per Mistral. Licence is Mistral Ecosystem Open-Weight 5, a modified MIT — free unless you are a model hoster or big company making a lot of money from them. Flash AA Intelligence Index 40.4 and internal PR-task figures are vendor-cited/vendor-run. Page includes a Flash-vs-Nano monthly cost calculator with cache-hit rate.
+- Muse Video 2 & Image 2 Cost Calculator: https://agent-tools-liard.vercel.app/muse-video-2/
+  - Meta generative media models released December 16, 2026, rolling out in the Muse app and Meta Model API (model IDs muse-video-2.0, muse-image-2.0). Video 2: 4-30 second clips (10 default), 720p, synchronized audio, priced $0.08 per output second AND $0.08 per input-video second, so editing or continuing bills both sides - a 30s new clip is $2.40, a 30s edit is $4.80. Image 2: $0.01 per image returned (100 frames = $1.00). Reference images/audio supplied by the user carry no separate charge per Meta's pricing page (dev.meta.ai/products/meta-model-api). Muse app consumer pricing and limits not announced as of December 17, 2026. Page includes a per-clip/edit/monthly calculator.
 - Gemini Decision 2: https://agent-tools-liard.vercel.app/gemini-decision-2/
   - Google DeepMind decision model released December 15, 2026 (model code gemini-decision-2) via the Gemini Decisions API in AI Studio, public preview in Gemini for business. Judges instead of writing: one shared input (text/image/audio/video/PDF, up to 262,144 tokens) plus up to 1,000 fixed noul/choice/score questions returns calibrated probabilities, zero output tokens. Price unchanged from Decision 1: $0.10 per million input tokens, $0 output, shared input billed once per request, no thinking-token charges, no context caching or Batch API; no-cost AI Studio tier for prototyping. Google launch figures: Artificial Analysis Decision Index 79 tied first (+13), 120-170 ms latency. Migration catch: yes/no probabilities now span full 0-1 (Decision 1 clamped 0.01-0.99) and rubric confidence is spread-aware, so thresholds must be recalibrated. Page includes a per-question cost calculator.
 - DeepSeek V4.1 Flash 1214: https://agent-tools-liard.vercel.app/deepseek-v4-1-flash-1214/
