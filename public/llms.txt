@@ -1,6 +1,6 @@
 # Agent Tools — agent-tools-liard.vercel.app
 
-> Free, browser-based calculators and checkers for developers building AI coding agents. No signup. Updated December 15, 2026.
+> Free, browser-based calculators and checkers for developers building AI coding agents. No signup. Updated December 16, 2026.
 
 Agent Tools helps developers estimate AI token cost and context usage, budget MCP tool tokens, and validate AGENTS.md instruction files. All tools run in the browser. The site also publishes guides to new AI coding tools, agent frameworks, and model releases, with launch dates, pricing, limits, and what is still unconfirmed.
 
@@ -29,6 +29,8 @@ Agent Tools helps developers estimate AI token cost and context usage, budget MC
 
 ## Guides
 
+- Gemini Decision 2: https://agent-tools-liard.vercel.app/gemini-decision-2/
+  - Google DeepMind decision model released December 15, 2026 (model code gemini-decision-2) via the Gemini Decisions API in AI Studio, public preview in Gemini for business. Judges instead of writing: one shared input (text/image/audio/video/PDF, up to 262,144 tokens) plus up to 1,000 fixed noul/choice/score questions returns calibrated probabilities, zero output tokens. Price unchanged from Decision 1: $0.10 per million input tokens, $0 output, shared input billed once per request, no thinking-token charges, no context caching or Batch API; no-cost AI Studio tier for prototyping. Google launch figures: Artificial Analysis Decision Index 79 tied first (+13), 120-170 ms latency. Migration catch: yes/no probabilities now span full 0-1 (Decision 1 clamped 0.01-0.99) and rubric confidence is spread-aware, so thresholds must be recalibrated. Page includes a per-question cost calculator.
 - DeepSeek V4.1 Flash 1214: https://agent-tools-liard.vercel.app/deepseek-v4-1-flash-1214/
   - DeepSeek checkpoint update released December 14, 2026, replacing the October 1017 build behind the same deepseek-flash API name; adds autonomous desktop computer use and native parallel tool calling, 1M context, 384K max output, MIT open weights on Hugging Face and ModelScope. Official API price unchanged: $0.15 input (cache miss) / $0.003 cache hit / $0.60 output per million tokens off-peak, doubled at peak (Mon-Fri 01:00-04:00 and 06:00-10:00 UTC, excluding Chinese public holidays). Page includes an agent-run cost calculator built on cache-hit rate and peak timing, a peak-hours timezone table, and vs V4 Pro / GPT-6.2 Sol pricing. Benchmark gains (Terminal-Bench 4.1 61.1, OSWorld V2.1 83.3) are vendor-reported. Third-party router prices (e.g. OpenRouter $0.10/$0.40) are kept separate from official rates.
 - Sitepeel: https://agent-tools-liard.vercel.app/sitepeel/
