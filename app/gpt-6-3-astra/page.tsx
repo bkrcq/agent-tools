@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   title: 'GPT-6.3 Astra Pricing Calculator & Guide',
   description:
     'GPT-6.3 Astra costs $8/$40 per 1M tokens, $16/$60 over 272K input. Calculate your bill, compare GPT-6.2, and see persistent mode and audio/video changes.',
-  alternates: { canonical: '/gpt-6-3-astra/' },
+  alternates: { canonical: '/gpt-6-3-astra' },
 };
 
 const faqs = [

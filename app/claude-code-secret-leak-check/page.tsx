@@ -5,7 +5,7 @@ export const metadata: Metadata = {
   title: "Claude Code Secret Leak: 'Don't Ask Again'",
   description:
     'Apiiro found 1,122 public copies of Claude Code’s .claude/settings.local.json with real secrets. Search your GitHub org and rotate anything committed.',
-  alternates: { canonical: '/claude-code-secret-leak-check/' },
+  alternates: { canonical: '/claude-code-secret-leak-check' },
 };
 
 const faqs = [

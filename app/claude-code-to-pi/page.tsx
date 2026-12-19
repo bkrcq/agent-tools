@@ -5,7 +5,7 @@ export const metadata: Metadata = {
   title: 'Claude Code to Pi: Should You Switch? A 2026 Guide',
   description:
     'A developer quit Claude Code for Pi after a year. What Pi is, what it leaves out (no permission system, no sub-agents), and whether switching saves money.',
-  alternates: { canonical: '/claude-code-to-pi/' },
+  alternates: { canonical: '/claude-code-to-pi' },
 };
 
 const faqs = [

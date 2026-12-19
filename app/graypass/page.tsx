@@ -5,7 +5,7 @@ export const metadata: Metadata = {
   title: 'GrayPass: Verify Control Before Agent Actions',
   description:
     'GrayPass checks whether the expected person is still in control before a sensitive action runs, using Brainprint behavior evidence and a signed Proof of Agency.',
-  alternates: { canonical: '/graypass/' },
+  alternates: { canonical: '/graypass' },
 };
 
 const faqs = [

@@ -5,7 +5,7 @@ export const metadata: Metadata = {
   title: 'Strata: Run a 125B Model on Any Hardware',
   description:
     'Strata runs big models like Qwen3.8-Flash-Next (125B) on consumer hardware — NVIDIA, AMD, Intel Arc or Apple Silicon — with a one-click install. Free, open source, no account.',
-  alternates: { canonical: '/strata/' },
+  alternates: { canonical: '/strata' },
 };
 
 const faqs = [

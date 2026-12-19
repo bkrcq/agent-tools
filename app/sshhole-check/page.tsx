@@ -5,7 +5,7 @@ export const metadata: Metadata = {
   title: 'sshhole Check: Is Your SSH Server Exposed?',
   description:
     'CVE-2026-123158 (sshhole): a 257-byte password can log into locked accounts on musl Linux without PAM. Five read-only checks \u2014 no credentials needed.',
-  alternates: { canonical: '/sshhole-check/' },
+  alternates: { canonical: '/sshhole-check' },
 };
 
 const faqs = [

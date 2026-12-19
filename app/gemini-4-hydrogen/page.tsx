@@ -5,7 +5,7 @@ export const metadata: Metadata = {
   title: 'Gemini 4 Hydrogen Guide: Pricing, Orchestrator',
   description:
     'Gemini 4 Hydrogen: Google\u2019s fast execution model for coding agents — 1M context, $1.50/$7.50 per million tokens, Antigravity Orchestrator with Carbon.',
-  alternates: { canonical: '/gemini-4-hydrogen/' },
+  alternates: { canonical: '/gemini-4-hydrogen' },
 };
 
 const faqs = [

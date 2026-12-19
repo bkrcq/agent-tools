@@ -1,6 +1,6 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
-export const metadata: Metadata = { title: 'AI Token Usage Guide — Estimate Token Cost, Context Usage & MCP Budget', description: 'How to estimate AI token usage: count tokens from text, turn usage into cost with your provider’s prices, and budget context window and MCP tool output.', alternates: { canonical: '/ai-token-usage-guide/' } };
+export const metadata: Metadata = { title: 'AI Token Usage Guide — Estimate Token Cost, Context Usage & MCP Budget', description: 'How to estimate AI token usage: count tokens from text, turn usage into cost with your provider’s prices, and budget context window and MCP tool output.', alternates: { canonical: '/ai-token-usage-guide' } };
 const faqs = [
   { q: 'How do I estimate token usage from plain text?', a: 'As a rough starting point, English text averages about 4 characters per token, or about 0.75 words per token. Code, non-English text, and unusual formatting tokenize less efficiently, so treat any character-based estimate as a planning figure and measure with your provider’s tokenizer for exact counts.' },
   { q: 'How do I turn token usage into a cost estimate?', a: 'Multiply input tokens by your provider’s input price per million tokens, and output tokens by the output price, then scale by calls per day and days per month. Prices change often, so always enter the rates from your provider’s official pricing page — this site intentionally ships with zero default prices rather than stale ones.' },

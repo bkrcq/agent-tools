@@ -5,7 +5,7 @@ export const metadata: Metadata = {
   title: 'Skillland: Score Skills Before Installing',
   description:
     'Skillland grades 4,462 popular agent skills before you install them: four areas, 58 rules, a free browser validator, npm CLI and GitHub Action. Free, no signup.',
-  alternates: { canonical: '/skillland/' },
+  alternates: { canonical: '/skillland' },
 };
 
 const faqs = [

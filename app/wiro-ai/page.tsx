@@ -5,7 +5,7 @@ export const metadata: Metadata = {
   title: 'Wiro AI: Give Your AI Agent Its Own Computer',
   description:
     'Wiro AI gives every AI agent its own computer in the cloud: a private pod that installs software, browses the web, and works 24/7. Plans from $5 a month.',
-  alternates: { canonical: '/wiro-ai/' },
+  alternates: { canonical: '/wiro-ai' },
 };
 
 const faqs = [

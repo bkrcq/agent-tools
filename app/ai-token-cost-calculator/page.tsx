@@ -1,7 +1,7 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { TokenCostCalculator } from '@/components/calculators';
-export const metadata: Metadata = { title: 'AI Token Cost Calculator — Estimate LLM Token Usage Cost per Call, Day & Month', description: 'AI token usage calculator: estimate LLM input and output cost per call, per day, and per month from your own token counts and provider prices.', alternates: { canonical: '/ai-token-cost-calculator/' } };
+export const metadata: Metadata = { title: 'AI Token Cost Calculator — Estimate LLM Token Usage Cost per Call, Day & Month', description: 'AI token usage calculator: estimate LLM input and output cost per call, per day, and per month from your own token counts and provider prices.', alternates: { canonical: '/ai-token-cost-calculator' } };
 
 const faqs = [
   {

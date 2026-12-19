@@ -5,7 +5,7 @@ export const metadata: Metadata = {
   title: 'Modern Web Guidance 1.0: Install & Audit Guide',
   description:
     'Google Chrome released Modern Web Guidance 1.0 on 10 November 2026: a free skill that teaches coding agents modern web patterns, now with a codebase audit.',
-  alternates: { canonical: '/modern-web-guidance/' },
+  alternates: { canonical: '/modern-web-guidance' },
 };
 
 const faqs = [
@@ -129,7 +129,7 @@ export default function Page() {
           which is where most teams&rsquo; agents spend most of their time.
         </p>
 
-        <h2>Install</h2>
+        <h2 id="install">Install</h2>
         <p>
           The recommended method is the CLI built by the Chrome team. Run it in a project
           directory:
@@ -157,6 +157,13 @@ export default function Page() {
           scanners are not a substitute for reading what it installs.
         </p>
 
+        <h2 id="verify">Check that the installation works</h2>
+        <ol>
+          <li>Start a fresh agent session in a small project. Ask which guidance it can load and request the source path.</li>
+          <li>Choose one page with a known accessibility issue. Request a read-only review and check that the finding points to the correct file and element.</li>
+          <li>If the skill is missing, compare project and user installation paths. Restart the client and verify its working directory before reinstalling.</li>
+        </ol>
+        <p>For a larger repository, repeat the check on a single folder and compare the <Link href="/context-window-calculator">context budget</Link> before expanding the scope.</p>
         <h2>How to run the audit</h2>
         <ol>
           <li><strong>Set a browser support policy first.</strong> Decide which browsers and versions you support and write it in your <code>AGENTS.md</code>. The guides give Baseline dates; the policy is what turns those dates into decisions.</li>

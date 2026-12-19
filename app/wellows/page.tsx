@@ -5,7 +5,7 @@ export const metadata: Metadata = {
   title: 'Wellows 2.0: Get Cited by AI Answers',
   description:
     'Wellows 2.0 tracks whether ChatGPT, Gemini, Perplexity, and Google AI cite your brand, then hands you the fix. KIVA and OPTA agents, pricing, and limits.',
-  alternates: { canonical: '/wellows/' },
+  alternates: { canonical: '/wellows' },
 };
 
 const faqs = [

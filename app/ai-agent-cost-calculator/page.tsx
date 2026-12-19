@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   title: 'AI Agent Cost Calculator — Multi-Turn Loop, Prompt Cache & MCP Spend',
   description:
     'Estimate real AI agent cost per run and per month. Accounts for multi-turn compounding context history, MCP schema overhead, input vs output pricing, and prompt caching.',
-  alternates: { canonical: '/ai-agent-cost-calculator/' },
+  alternates: { canonical: '/ai-agent-cost-calculator' },
 };
 
 const faqs = [

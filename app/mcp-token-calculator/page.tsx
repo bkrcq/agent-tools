@@ -1,7 +1,7 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { McpBudgetCalculator } from '@/components/calculators';
-export const metadata: Metadata = { title: 'MCP Token Calculator — Estimate MCP Tool Schema & Response Token Budget', description: 'MCP token calculator: estimate how much of an agent’s token budget MCP tool schemas and repeated tool responses consume.', alternates: { canonical: '/mcp-token-calculator/' } };
+export const metadata: Metadata = { title: 'MCP Token Calculator — Estimate MCP Tool Schema & Response Token Budget', description: 'MCP token calculator: estimate how much of an agent’s token budget MCP tool schemas and repeated tool responses consume.', alternates: { canonical: '/mcp-token-calculator' } };
 
 const faqs = [
   {

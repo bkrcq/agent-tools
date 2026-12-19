@@ -5,7 +5,7 @@ export const metadata: Metadata = {
   title: 'Perplexity Decider v1.3: Locate & Pricing',
   description:
     'Perplexity Decider v1.3 adds Locate text-span extraction to an open-weight decision model. Pricing, limits, and a same-dataset comparison vs Gemini Decision 1.',
-  alternates: { canonical: '/perplexity-decider-v1-3/' },
+  alternates: { canonical: '/perplexity-decider-v1-3' },
 };
 
 const faqs = [

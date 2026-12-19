@@ -5,7 +5,7 @@ export const metadata: Metadata = {
   title: 'Windows 11 Coding Agent Telemetry: Opt Out',
   description:
     'Windows 11 records which coding agents you use — Codex, Claude, Copilot, Cursor — and uploads it as optional diagnostic data. What it collects, how to opt out.',
-  alternates: { canonical: '/windows-11-coding-agent-telemetry/' },
+  alternates: { canonical: '/windows-11-coding-agent-telemetry' },
 };
 
 const faqs = [

@@ -4,7 +4,7 @@ import Calculator from './calculator';
 export const metadata: Metadata = {
   title: 'Muse Video 2 & Image 2 Cost Calculator',
   description: 'Muse Video 2 costs $0.08/sec out and $0.08/sec in for edits; Image 2 is $0.01/image. Calculate per-clip, edit and monthly cost.',
-  alternates: { canonical: '/muse-video-2/' },
+  alternates: { canonical: '/muse-video-2' },
 };
 const faqs = [
   { q: "What are Muse Video 2 and Muse Image 2, and when did they launch?", a: "Muse Video 2 (model ID muse-video-2.0) and Muse Image 2 (model ID muse-image-2.0) are Meta's second-generation generative media models, released 16 December 2026 and rolling out in the Muse app and through the Meta Model API. Video 2 generates clips of 4 to 30 seconds (10 seconds by default) at 720p with synchronized audio, and can edit or continue an existing clip. Image 2 returns generated images, which is also how you would produce reference frames to steer a video." },
