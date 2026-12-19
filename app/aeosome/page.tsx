@@ -5,7 +5,7 @@ export const metadata: Metadata = {
   title: 'AEOsome: Get Your Products Recommended by AI',
   description:
     'AEOsome checks whether ChatGPT and Google AI Mode recommend your products, audits pages they read, gives prioritized fixes. Shopify, WooCommerce, one-click.',
-  alternates: { canonical: '/aeosome/' },
+  alternates: { canonical: '/aeosome' },
 };
 
 const faqs = [

@@ -1,6 +1,6 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
-export const metadata: Metadata = { title: 'AGENTS.md Guide — What to Include, Examples & Validation Checklist', description: 'AGENTS.md guide: what belongs in an AI coding instruction file, a starter skeleton, common mistakes, and how to validate AGENTS.md, CLAUDE.md, and Codex files.', alternates: { canonical: '/agents-md-guide/' } };
+export const metadata: Metadata = { title: 'AGENTS.md Guide — What to Include, Examples & Validation Checklist', description: 'AGENTS.md guide: what belongs in an AI coding instruction file, a starter skeleton, common mistakes, and how to validate AGENTS.md, CLAUDE.md, and Codex files.', alternates: { canonical: '/agents-md-guide' } };
 const faqs = [
   { q: 'What is an AGENTS.md file?', a: 'A short instruction file at a project’s root that tells an AI coding agent how the project works: its purpose, how to set it up, how to test, how code should be structured and styled, and what it must never do. Agents read it before acting, so it prevents whole classes of wrong first moves.' },
   { q: 'What sections should AGENTS.md include?', a: 'At minimum: purpose, setup, tests, structure, style, commit conventions, environment variables, and safety rules. The validator on this site checks exactly these sections, and missing ones are the most common reason agents improvise badly.' },

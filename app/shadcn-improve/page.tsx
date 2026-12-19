@@ -5,7 +5,7 @@ export const metadata: Metadata = {
   title: 'shadcn improve: Audit with the Best, Run Cheap',
   description:
     'shadcn\u2019s improve skill audits your codebase with your best model and writes plans for cheaper models to execute in an isolated worktree. Free, MIT-licensed.',
-  alternates: { canonical: '/shadcn-improve/' },
+  alternates: { canonical: '/shadcn-improve' },
 };
 
 const faqs = [

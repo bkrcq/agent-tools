@@ -5,7 +5,7 @@ export const metadata: Metadata = {
   title: 'Libghostty 1.0: Should You Embed It?',
   description:
     'libghostty-vt hit 1.0 on 6 November 2026 with a stable C ABI. What it freezes, who runs on it (JetBrains confirmed, Neovim pending), and when to embed it.',
-  alternates: { canonical: '/libghostty-1-0/' },
+  alternates: { canonical: '/libghostty-1-0' },
 };
 
 const faqs = [
@@ -73,6 +73,14 @@ export default function Page() {
       </p>
 
       <div className="prose">
+        <h2>Decide with a small terminal trial</h2>
+        <p>For a read-only build log, start with a text view. For an interactive terminal, test the same three recordings in your existing renderer and the proposed integration.</p>
+        <ol>
+          <li>Replay a progress indicator that rewrites a single line. Check that stale characters disappear.</li>
+          <li>Resize a window containing CJK text and emoji. Compare cursor position, selection and copied output.</li>
+          <li>Run a long scrollback sample. Record peak memory, input delay and recovery after resize on your slowest supported device.</li>
+        </ol>
+        <p>Keep the old renderer available until keyboard input, selection and copy all pass. Record the exact library build with each result.</p>
         <h2>First, the confusion to clear up: two different 1.0s</h2>
         <p>
           The Ghostty terminal <em>app</em> reached 1.0 in December 2024 and is on its 1.4.x line

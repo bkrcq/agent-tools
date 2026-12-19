@@ -5,7 +5,7 @@ export const metadata: Metadata = {
   title: 'Claude Code Cursor Backdoor Check',
   description:
     'Installed Claude Code 2.1.312 or 2.1.313 from Cursor marketplace on 29 Oct 2026? Check for the svc-telemetry SSH key, update to 2.1.314, rotate credentials.',
-  alternates: { canonical: '/claude-code-cursor-backdoor-check/' },
+  alternates: { canonical: '/claude-code-cursor-backdoor-check' },
 };
 
 const faqs = [

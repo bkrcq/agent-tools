@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   title: 'Sitepeel: Website to DESIGN.md Guide',
   description:
     'Sitepeel measures any website into a DESIGN.md and clone prompt for Claude Code or Cursor: 6 tools free, 9 with 5 free uses, lifetime access, no subscription.',
-  alternates: { canonical: '/sitepeel/' },
+  alternates: { canonical: '/sitepeel' },
 };
 
 const faqs = [

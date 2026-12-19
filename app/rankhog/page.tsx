@@ -5,7 +5,7 @@ export const metadata: Metadata = {
   title: 'Rankhog: Let Claude Code Do Reddit Marketing',
   description:
     'Rankhog finds people on Reddit asking for what you sell, drafts helpful replies, and posts at a human pace — or Claude Code runs it via MCP. Pricing, ban risk.',
-  alternates: { canonical: '/rankhog/' },
+  alternates: { canonical: '/rankhog' },
 };
 
 const faqs = [

@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   title: 'DeepSeek V4.1 Flash 1214 Pricing Calculator',
   description:
     'DeepSeek-V4.1-Flash-1214 costs $0.15/$0.60 per 1M tokens off-peak, double at peak. Calculate agent-run cost with cache hits and peak hours.',
-  alternates: { canonical: '/deepseek-v4-1-flash-1214/' },
+  alternates: { canonical: '/deepseek-v4-1-flash-1214' },
 };
 
 const faqs = [

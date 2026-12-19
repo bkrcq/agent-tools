@@ -5,7 +5,7 @@ export const metadata: Metadata = {
   title: 'Rakazo: Self-Hosted Grok Bot Alternative Guide',
   description:
     'Rakazo topped Product Hunt on 15 Nov 2026: an open-source, self-hosted Grok Bot alternative with persistent AI teammates. Free to self-host; hosted from $15/mo.',
-  alternates: { canonical: '/rakazo/' },
+  alternates: { canonical: '/rakazo' },
 };
 
 const faqs = [

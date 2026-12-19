@@ -5,7 +5,7 @@ export const metadata: Metadata = {
   title: 'Raea: Free AI Video and Game Engine',
   description:
     'Raea turns a prompt into a video, 3D scene or game written as React and TypeScript, rendered on your own GPU. Free with no account; Pro is $15 a month.',
-  alternates: { canonical: '/raea/' },
+  alternates: { canonical: '/raea' },
 };
 
 const faqs = [

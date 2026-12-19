@@ -5,7 +5,7 @@ export const metadata: Metadata = {
   title: 'Jev + Opus Routing: 98.8% at 4x Lower Cost',
   description:
     'Jev + Claude Opus 5.5 hybrid routing hit 98.8% accuracy at $0.88 per 1,000 identities in Hightouch\u2019s test \u2014 near-frontier quality for a quarter of the cost.',
-  alternates: { canonical: '/jev-hybrid-routing/' },
+  alternates: { canonical: '/jev-hybrid-routing' },
 };
 
 const faqs = [

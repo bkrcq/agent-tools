@@ -1,7 +1,7 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { ContextWindowCalculator } from '@/components/calculators';
-export const metadata: Metadata = { title: 'Context Window Calculator — Check Token Usage Against Any Model’s Context Limit', description: 'Context window calculator: see how much of a model’s context window your prompt, tool output, and history occupy, and how much room is left.', alternates: { canonical: '/context-window-calculator/' } };
+export const metadata: Metadata = { title: 'Context Window Calculator — Check Token Usage Against Any Model’s Context Limit', description: 'Context window calculator: see how much of a model’s context window your prompt, tool output, and history occupy, and how much room is left.', alternates: { canonical: '/context-window-calculator' } };
 
 const faqs = [
   {

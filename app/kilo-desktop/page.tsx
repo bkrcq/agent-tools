@@ -5,7 +5,7 @@ export const metadata: Metadata = {
   title: 'Kilo Desktop: Run Coding Agents in Parallel',
   description:
     'Kilo Desktop runs several coding agents side by side in one window, each in its own git worktree, with 500+ models at provider rates. Free for individuals.',
-  alternates: { canonical: '/kilo-desktop/' },
+  alternates: { canonical: '/kilo-desktop' },
 };
 
 const faqs = [

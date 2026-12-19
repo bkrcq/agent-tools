@@ -5,7 +5,7 @@ export const metadata: Metadata = {
   title: 'HiringNow: AI Job Agent Guide & Pricing',
   description:
     'HiringNow scans 247,000+ career sites, tailors your resume, and applies only with your approval. Pricing, the independent review, and AIApply comparison.',
-  alternates: { canonical: '/hiringnow/' },
+  alternates: { canonical: '/hiringnow' },
 };
 
 const faqs = [

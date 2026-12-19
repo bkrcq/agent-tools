@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   title: 'Claude Code Agent Summary Cost Calculator',
   description:
     'Check your Claude Code agent_summary cost: what the 16.4% Flamerix week and Anthropic’s 2% average mean, self-check via OpenTelemetry, fixes for 2.1.311+.',
-  alternates: { canonical: '/claude-code-agent-summary-cost/' },
+  alternates: { canonical: '/claude-code-agent-summary-cost' },
 };
 
 const faqs = [

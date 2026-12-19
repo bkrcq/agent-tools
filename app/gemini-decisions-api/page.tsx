@@ -5,7 +5,7 @@ export const metadata: Metadata = {
   title: 'Gemini Decisions API: 1,000 Questions, $0.10',
   description:
     'Gemini Decisions API scores up to 1,000 yes/no, choice, or rubric questions in one pass for $0.10 per million input tokens. Pricing, benchmarks, limits.',
-  alternates: { canonical: '/gemini-decisions-api/' },
+  alternates: { canonical: '/gemini-decisions-api' },
 };
 
 const faqs = [

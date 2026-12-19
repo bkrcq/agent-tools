@@ -5,7 +5,7 @@ export const metadata: Metadata = {
   title: 'Nod by n8n: Personal Agent Setup Guide',
   description:
     'Nod by n8n is a free, open-source personal agent that runs on your own computer, works in your apps and on real websites, and asks before it acts.',
-  alternates: { canonical: '/nod-by-n8n/' },
+  alternates: { canonical: '/nod-by-n8n' },
 };
 
 const faqs = [

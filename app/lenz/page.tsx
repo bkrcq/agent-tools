@@ -5,7 +5,7 @@ export const metadata: Metadata = {
   title: 'Lenz: Check AI Drafts in ChatGPT & Claude',
   description:
     'Lenz checks the figures, dates and citations in your AI draft against primary sources, inside ChatGPT and Claude. Free for 60 checks a month.',
-  alternates: { canonical: '/lenz/' },
+  alternates: { canonical: '/lenz' },
 };
 
 const faqs = [

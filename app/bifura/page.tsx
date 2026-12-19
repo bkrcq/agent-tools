@@ -5,7 +5,7 @@ export const metadata: Metadata = {
   title: 'Bifura: See Your Site the Way AI Agents Do',
   description:
     'Bifura fetches your site the way AI crawlers do, scores Agent readiness, and lets you test fixes in a sandbox first. Free score, $14 full report.',
-  alternates: { canonical: '/bifura/' },
+  alternates: { canonical: '/bifura' },
 };
 
 const faqs = [

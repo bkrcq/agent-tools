@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   title: 'Tabifai Pricing & Credits Calculator',
   description:
     'Tabifai builds self-healing AI web scrapers from one sentence: $0 trial, Pro $49/mo, Business $399/mo. Credits calculator plus vs Apify and Firecrawl.',
-  alternates: { canonical: '/tabifai/' },
+  alternates: { canonical: '/tabifai' },
 };
 
 const faqs = [

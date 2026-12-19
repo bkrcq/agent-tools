@@ -4,7 +4,7 @@ import Calculator from './calculator';
 export const metadata: Metadata = {
   title: 'Gemini Decision 2 Pricing Calculator',
   description: 'Gemini Decision 2 costs $0.10 per 1M input tokens, $0 output. Calculate per-question cost, migration changes vs Decision 1, and limits.',
-  alternates: { canonical: '/gemini-decision-2/' },
+  alternates: { canonical: '/gemini-decision-2' },
 };
 const faqs = [
   { q: "What is Gemini Decision 2 and when did it launch?", a: "Gemini Decision 2 (model code gemini-decision-2) is Google DeepMind's second decision model, released 15 December 2026 through the Gemini Decisions API in Google AI Studio, with public preview in Gemini for business on Google Cloud. Unlike a generative model, it writes nothing: you send one shared input (text, image, audio, video or PDF) plus fixed yes/no, multiple-choice or rubric questions, and it returns calibrated probability scores for each option in one pass, with zero output tokens. Google says more than 30 billion decisions had been scored through the API in its first month." },

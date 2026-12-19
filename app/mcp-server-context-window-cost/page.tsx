@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   title: 'MCP Server Context Window Cost Calculator — Measure Tool Schema Token Tax',
   description:
     'Calculate how much of your context window and monthly LLM bill MCP servers consume. Toggle 15 measured MCP server footprints or paste tools/list JSON locally.',
-  alternates: { canonical: '/mcp-server-context-window-cost/' },
+  alternates: { canonical: '/mcp-server-context-window-cost' },
 };
 
 const faqs = [

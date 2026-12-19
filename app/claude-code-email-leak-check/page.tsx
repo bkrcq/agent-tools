@@ -5,7 +5,7 @@ export const metadata: Metadata = {
   title: 'Claude Code Email Leak Check: 8 Bypasses',
   description:
     'Claude Code v2.1.317 added a privacy check blocking your email in User-Agent headers, but a test of the shipped code found 8 bypasses. Check your version.',
-  alternates: { canonical: '/claude-code-email-leak-check/' },
+  alternates: { canonical: '/claude-code-email-leak-check' },
 };
 
 const faqs = [

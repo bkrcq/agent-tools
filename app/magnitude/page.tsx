@@ -5,7 +5,7 @@ export const metadata: Metadata = {
   title: 'Magnitude: Run Big Models on Any Hardware',
   description:
     'Magnitude is a free, open-source inference engine that spreads big models across GPU, RAM and NVMe SSD, so they run on the Mac or PC you already own.',
-  alternates: { canonical: '/magnitude/' },
+  alternates: { canonical: '/magnitude' },
 };
 
 const faqs = [

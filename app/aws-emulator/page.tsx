@@ -5,7 +5,7 @@ export const metadata: Metadata = {
   title: 'AWS Emulator: Local AWS Testing Guide',
   description:
     'AWS Emulator (11 Nov 2026) runs 200+ AWS services on your laptop, free and CC0-licensed, built by AI agents. Install, limits, and the LocalStack comparison.',
-  alternates: { canonical: '/aws-emulator/' },
+  alternates: { canonical: '/aws-emulator' },
 };
 
 const faqs = [

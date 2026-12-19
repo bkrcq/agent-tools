@@ -1,3 +1,4 @@
+import GuideFinder from '@/components/guide-finder';
 import Link from 'next/link';
 import { TokenCostCalculator } from '@/components/calculators';
 
@@ -56,6 +57,7 @@ const guideGroups: { heading: string; guides: { href: string; title: string; tex
   {
     heading: 'Security checks',
     guides: [
+      { href: '/scan-agent-skill-before-installing', title: 'Review a skill before installation', text: 'Check what a skill reads, writes and sends before granting it access.' },
       { href: '/claude-code-cursor-backdoor-check', title: 'Cursor backdoor self-check', text: 'Check a Claude Code install that came from Cursor.' },
       { href: '/claude-code-email-leak-check', title: 'Claude Code email leak check', text: 'Check Claude Code 2.1.317 or later — the fix is partial and 8 bypasses were found.' },
       { href: '/claude-code-secret-leak-check', title: 'Secret leak self-check', text: 'Clicked “Don’t ask again” in Claude Code on a command with a password? Check it here.' },
@@ -102,6 +104,8 @@ const guideGroups: { heading: string; guides: { href: string; title: string; tex
   },
 ];
 
+const guideCount = guideGroups.reduce((count, group) => count + group.guides.length, 0);
+
 export default function Home() {
   return (
     <>
@@ -111,8 +115,9 @@ export default function Home() {
             <p className="eyebrow">Free browser-based AI developer tools</p>
             <h1>How much will your AI agent cost — and how much context is left?</h1>
             <p className="hero-copy">Work out what each call costs in tokens, how much of your context window is still free, and how much of it your MCP tools will eat — before you run the agent.</p>
-            <p className="hero-example"><strong>Example:</strong> 10,000 input + 2,000 output tokens at $1.50 / $7.50 per 1M = <strong>$0.03 per call</strong>. Try it with your own numbers on the right.</p>
+            <p className="hero-example"><strong>Example:</strong> 10,000 input + 2,000 output tokens at $1.50 / $7.50 per 1M = <strong>$0.03 per call</strong>. Try it with your own numbers in the calculator.</p>
             <div className="hero-actions">
+              <Link className="button" href="#find-guide">Search guides</Link>
               <Link className="button primary" href="#tools">See the 7 tools</Link>
               <a className="button secondary" href="https://github.com/bkrcq/agent-tools" target="_blank" rel="noreferrer">View on GitHub</a>
             </div>
@@ -128,7 +133,7 @@ export default function Home() {
       <section className="stats-strip" aria-label="Site at a glance">
         <div className="shell stats-inner">
           <div><strong>7</strong><span>free tools</span></div>
-          <div><strong>44</strong><span>guides &amp; checks</span></div>
+          <div><strong>{guideCount}</strong><span>guides &amp; checks</span></div>
           <div><strong>$0</strong><span>no signup</span></div>
           <div><strong>100%</strong><span>in-browser</span></div>
         </div>
@@ -172,24 +177,11 @@ export default function Home() {
         <div className="section-heading guides-heading">
           <div>
             <p className="eyebrow">Guides &amp; checks</p>
-            <h2>44 guides and self-checks</h2>
+            <h2>{guideCount} guides and self-checks</h2>
           </div>
           <p className="muted">Short reads and checks for the problems developers hit when running coding agents.</p>
         </div>
-        {guideGroups.map((group) => (
-          <div className="guide-group" key={group.heading}>
-            <h3>{group.heading}</h3>
-            <div className="guide-grid">
-              {group.guides.map((guide) => (
-                <Link className="guide-card" href={guide.href} key={guide.href}>
-                  <h4>{guide.title}</h4>
-                  <p>{guide.text}</p>
-                  <span>Read guide →</span>
-                </Link>
-              ))}
-            </div>
-          </div>
-        ))}
+        <GuideFinder groups={guideGroups} />
       </section>
     </>
   );

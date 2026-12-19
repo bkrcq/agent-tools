@@ -4,7 +4,7 @@ import Calculator from './calculator';
 export const metadata: Metadata = {
   title: 'Mistral 5 Flash & Nano Pricing Calculator',
   description: 'Mistral 5 Flash is $0.21/$0.60 per million tokens, Nano exactly half at $0.105/$0.30. Calculate monthly cost with cache hits.',
-  alternates: { canonical: '/mistral-5-flash-nano/' },
+  alternates: { canonical: '/mistral-5-flash-nano' },
 };
 const faqs = [
   { q: "What are Mistral 5 Flash and Nano, and when did they launch?", a: "Mistral announced the Mistral 5 family preview on 17 December 2026 — 'very officially, the NemoChonks' — developed with NVIDIA and the Nemotron Coalition. Flash is a 422B-parameter Mixture-of-Experts model with 24B active per token, built for agentic and coding workloads. Nano is 95B total with 6.7B active (the blog rounds this to 7B), built for high-volume, latency- and cost-sensitive work, and Mistral says it runs on a single NVIDIA Hopper GPU. Both are Public Preview, version 5.0 in Mistral's docs, with a 1M-token context window and 256K max output. Preview means weights, behaviour and pricing can still change; Mistral gives no general-availability date, only 'more improvement coming soon'." },
