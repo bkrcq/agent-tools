@@ -52,6 +52,8 @@ const guideGroups: { heading: string; guides: { href: string; title: string; tex
       { href: '/gemini-decision-2', title: 'Gemini Decision 2 pricing calculator', text: 'Judge model at $0.10 per million input, $0 output — 1,000 questions on one shared input, thresholds need recalibrating.' },
       { href: '/muse-video-2', title: 'Muse Video 2 cost calculator', text: 'Meta video at $0.08/sec out and $0.08/sec in — edits bill double; Image 2 frames are $0.01 each.' },
       { href: '/mistral-5-flash-nano', title: 'Mistral 5 Flash & Nano pricing calculator', text: 'Open-weight previews at $0.21/$0.60 and $0.105/$0.30 per million — Nano is exactly half of Flash.' },
+      { href: '/gemini-helium', title: 'Gemini Helium pricing calculator', text: 'Same $1.50/$7.50 list price as Hydrogen — the saving, if any, is fewer output tokens per task.' },
+      { href: '/perplexity-for-engineering', title: 'Perplexity Engineering credits calculator', text: 'Coding agent on Computer credits at 100 = $1 — Pro has no monthly credits, Max includes 10,000.' },
     ],
   },
   {
